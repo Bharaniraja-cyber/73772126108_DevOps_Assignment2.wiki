@@ -1,5 +1,5 @@
 # DockerHub
-
+1)
 Run Docker_File:
 
 <img width="1440" alt="Screenshot 2024-03-31 at 12 13 18 PM" src="https://github.com/Bharaniraja-cyber/73772126108_DevOps_Assignment2/assets/112407557/16273d63-9253-4753-827f-2efca07773a1">
