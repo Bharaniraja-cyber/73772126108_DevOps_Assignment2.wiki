@@ -4,22 +4,24 @@
 Run Docker_File:
 
 
-<img width="1440" alt="Screenshot 2024-03-31 at 12 13 18 PM" src="https://github.com/Bharaniraja-cyber/73772126108_DevOps_Assignment2/assets/112407557/16273d63-9253-4753-827f-2efca07773a1">
+<img width="1440" alt="Screenshot 2024-04-03 at 10 45 22 AM" src="https://github.com/Bharaniraja-cyber/73772126108_DevOps_Assignment2/assets/112407557/8f2e6780-efbd-4661-9d00-ff3fa4c02fa6">
+
 
 
 Run java_file:
 
 
-<img width="1440" alt="Screenshot 2024-03-31 at 12 14 32 PM" src="https://github.com/Bharaniraja-cyber/73772126108_DevOps_Assignment2/assets/112407557/afd2dec3-92bc-41c2-b19f-2ef49b08b7fb">
+<img width="1440" alt="Screenshot 2024-04-03 at 10 47 21 AM" src="https://github.com/Bharaniraja-cyber/73772126108_DevOps_Assignment2/assets/112407557/4fc1c56d-4603-4be9-a403-52365bda4288">
+
 
 
 Containers in DockerHub:
 
 
-<img width="1440" alt="Screenshot 2024-03-31 at 12 37 27 PM" src="https://github.com/Bharaniraja-cyber/73772126108_DevOps_Assignment2/assets/112407557/425a4c51-a3e8-4b04-b0a6-82d3ec2b3c28">
+<img width="1440" alt="Screenshot 2024-04-03 at 10 47 27 AM" src="https://github.com/Bharaniraja-cyber/73772126108_DevOps_Assignment2/assets/112407557/a1eb7150-fb55-4cf5-bbab-2cdd697a59da">
 
+<img width="1440" alt="Screenshot 2024-04-03 at 10 49 25 AM" src="https://github.com/Bharaniraja-cyber/73772126108_DevOps_Assignment2/assets/112407557/ec52f364-5c2f-4fbb-8283-8385c8078229">
 
-<img width="1440" alt="Screenshot 2024-03-31 at 12 37 42 PM" src="https://github.com/Bharaniraja-cyber/73772126108_DevOps_Assignment2/assets/112407557/0aedf730-1eaa-4779-a6c6-b1abfc432bd3">
 
  
 # 2) Convert Web application to Docker Image by using Dockerfile
